@@ -93,3 +93,7 @@ finally:
 ```
 
 The async client implements the context-manager protocol — `async with AsyncAcmeClient(...)` closes on exit.
+
+## Async-first usage in FastAPI handlers
+
+When using inside async handlers, ALWAYS use `AsyncAcmeClient` — calling sync `AcmeClient.request` from an async context blocks the event loop for the entire HTTP round-trip. Use `httpx`-style `async with` to manage the connection pool lifecycle correctly.

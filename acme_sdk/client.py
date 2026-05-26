@@ -39,7 +39,7 @@ class AcmeClient:
             timeout=timeout,
             headers={
                 "Authorization": f"Bearer {api_key}",
-                "User-Agent": "acme-sdk-python/2.3.1",
+                "User-Agent": "acme-sdk-python/2.3.2",
             },
         )
         self.workflows = WorkflowsOps(self)
@@ -72,7 +72,7 @@ class AsyncAcmeClient:
             timeout=timeout,
             headers={
                 "Authorization": f"Bearer {api_key}",
-                "User-Agent": "acme-sdk-python/2.3.1",
+                "User-Agent": "acme-sdk-python/2.3.2",
             },
         )
         self.workflows = AsyncWorkflowsOps(self)
